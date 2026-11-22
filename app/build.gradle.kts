@@ -20,7 +20,9 @@ val versionPatch = 5
 android {
     namespace = "net.mm2d.codereader"
     compileSdk {
-        version = release(37)
+        version = release(37) {
+            minorApiLevel = 2
+        }
     }
     defaultConfig {
         applicationId = "net.mm2d.codereader"
