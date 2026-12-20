@@ -13,7 +13,8 @@ import net.mm2d.codereader.BuildConfig
 class Preferences<K>(
     context: Context,
     name: String,
-) where K : Enum<*>,
+)
+    where K : Enum<*>,
           K : Key {
     val dataStore: SharedPreferenceDataStore =
         SharedPreferenceDataStore(

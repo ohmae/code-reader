@@ -9,7 +9,7 @@ versionCatalogUpdate = "1.1.2"
 
 androidxCore = "1.20.0"
 androidxAppCompat = "1.8.0"
-androidxActivity = "1.13.0"
+androidxActivity = "1.13.1"
 androidxLifecycle = "2.11.1"
 androidxNavigation3 = "1.2.2"
 androidxComposeBom = "2026.12.00"
@@ -23,7 +23,7 @@ material = "1.14.0"
 playReview = "2.0.2"
 playAppUpdate = "2.1.0"
 
-ktlint = "1.8.0"
+ktlint = "2.0.0"
 junit = "4.13.2"
 robolectric = "4.18.1"
 androidxTestCore = "1.7.0"
@@ -81,7 +81,7 @@ profileInstaller = { group = "androidx.profileinstaller", name = "profileinstall
 testRule = { group = "androidx.test", name = "rules", version.ref = "testRule" }
 uiAutomator = { group = "androidx.test.uiautomator", name = "uiautomator", version.ref = "uiAutomator" }
 
-ktlint = { group = "com.pinterest.ktlint", name = "ktlint-cli", version.ref = "ktlint" }
+ktlint = { group = "io.github.ktlint.core", name = "ktlint-cli", version.ref = "ktlint" }
 
 # for release
 
